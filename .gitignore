@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+.env
+*.log
+.venv/
+venv/
+last_known_ip.txt

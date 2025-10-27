@@ -4,7 +4,7 @@ Monitor your Ubuntu server's IP address and receive email notifications when it 
 
 ## Features
 
-- 🔍 Monitors public IP address at configurable intervals
+- 🔍 Monitors private IP address at configurable intervals
 - 📧 Sends email notifications when IP changes
 - 📝 Comprehensive logging
 - ⚙️ Easy configuration via environment variables
@@ -66,13 +66,7 @@ CHECK_INTERVAL=300  # Check every 5 minutes
 ### Run the IP monitor
 
 ```bash
-uv run ip-notifier
-```
-
-Or run directly:
-
-```bash
-uv run python ip_notifier/main.py
+uv run ip_notifier
 ```
 
 ### Run in background
